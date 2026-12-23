@@ -26,6 +26,22 @@ export const CHANNELS: Channel[] = [
     tags: ["livre-audio-original"],
   },
   {
+    name: "AMoN_IV",
+    url: "https://www.youtube.com/@AMoN_IV",
+    description:
+      "Lectures en longues séries : « La Fin des Temps » côté Fantasy, puis les livres de base et la saga Éophores d'Age of Sigmar, avec un peu de 40k et de The Old World.",
+    status: "pause",
+    tags: ["livre-audio", "lore"],
+  },
+  {
+    name: "Anubis",
+    url: "https://www.youtube.com/@ledomainedanubis9420",
+    description:
+      "Deux vidéos marrantes, dans le genre du Donjon de Naheulbeuk : la saga MP3 parodique « 40k Deathwatch » en intégrale, et ses bonus.",
+    status: "pause",
+    tags: ["livre-audio-original"],
+  },
+  {
     name: "Auguste Val",
     url: "https://www.youtube.com/@augusteval",
     description:
@@ -141,6 +157,14 @@ export const CHANNELS: Channel[] = [
     url: "https://www.youtube.com/@elrit-8r",
     description:
       "Lore d'Age of Sigmar : cités, cultes et peuples des Royaumes Mortels, avec des passages de romans lus et commentés. La seule référence AoS !",
+    status: "active",
+    tags: ["lore"],
+  },
+  {
+    name: "Exterminatus",
+    url: "https://www.youtube.com/@Exterminatus_40000",
+    description:
+      "Longs récits sur les légions Space Marines ; la première série, prévue en six épisodes, raconte les Ultramarines de leur seul point de vue.",
     status: "active",
     tags: ["lore"],
   },
@@ -324,6 +348,14 @@ export const CHANNELS: Channel[] = [
       "100 % science-fiction originale en format chapitré (40k, cyberpunk et SF) ; séries écrites et narrées par l'auteur. Une référence absolue.",
     status: "active",
     tags: ["livre-audio-original"],
+  },
+  {
+    name: "Logos Historica",
+    url: "https://www.youtube.com/@logoshistorica5716",
+    description:
+      "Podcast à deux voix sur le lore 40k et 30k, au ton blagueur : Grande Croisade, Hérésie d'Horus, primarques et factions.",
+    status: "dead",
+    tags: ["podcast", "lore"],
   },
   {
     name: "Maître des Archives",
