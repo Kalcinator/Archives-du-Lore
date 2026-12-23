@@ -214,12 +214,12 @@ export const CHANNELS: Channel[] = [
     tags: ["lore"],
   },
   {
-    name: "L'apprenti Trouvère",
-    url: "https://www.youtube.com/@ApprentiTrouvere-40k",
+    name: "Trouvère - Peinture",
+    url: "https://www.youtube.com/@Trouv%C3%A8re-Peinture",
     description:
-      "Livres audio 40k écrits et narrés en autodidacte, en format chapitré. Il reste une référence.",
-    status: "dead",
-    tags: ["livre-audio", "livre-audio-original"],
+      "Anciennement L'apprenti Trouvère. Livres audio 40k narrés en autodidacte, en format chapitré ; il reste une référence. Ses dernières vidéos portent sur la peinture de figurines.",
+    status: "active",
+    tags: ["livre-audio", "livre-audio-original", "figurines"],
   },
   {
     name: "La grotte où il pleut",
