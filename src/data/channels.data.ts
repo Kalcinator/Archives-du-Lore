@@ -122,6 +122,14 @@ export const CHANNELS: Channel[] = [
     tags: ["lore"],
   },
   {
+    name: "Cygne Parlant",
+    url: "https://www.youtube.com/@cygneparlant",
+    description:
+      "Chaîne humoristique : détournements (Kaamelott, Louis de Funès, The Office), et « Warhaperos » sur les codex et la méta.",
+    status: "active",
+    tags: ["lore", "news"],
+  },
+  {
     name: "D&A",
     url: "https://www.youtube.com/@PapaDjoe",
     description:
