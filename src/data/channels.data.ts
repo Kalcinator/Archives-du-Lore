@@ -526,6 +526,14 @@ export const CHANNELS: Channel[] = [
     tags: ["lore"],
   },
   {
+    name: "Sword And Baguette",
+    url: "https://www.youtube.com/@SwordAndBaguette",
+    description:
+      "Warhammer: The Old World avant tout : les origines historiques et le lore des armées, des rapports de bataille, des revues de livres d'armée et l'actualité du jeu.",
+    status: "active",
+    tags: ["lore", "figurines", "news"],
+  },
+  {
     name: "Tabularia Vetita",
     url: "https://www.youtube.com/@TabulariaVetita",
     description:
